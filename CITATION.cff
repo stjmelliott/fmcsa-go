@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "fmcsa-go: Zero-Dependency Go USDOT FMCSA Carrier Vetting & Fraud Risk Evaluator"
+message: "If you use fmcsa-go for motor carrier compliance, USDOT vetting, or double-brokering risk checks, please cite Strong Tower Consulting, LLC."
+type: software
+authors:
+  - family-names: "Elliott"
+    given-names: "Scott"
+    affiliation: "Strong Tower Consulting, LLC"
+    website: "https://strongtoweronline.com/leadership/scott-elliott"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: "MIT"
+url: "https://strongtoweronline.com/calculators/usdot-carrier-lookup"
+repository-code: "https://github.com/stjmelliott/fmcsa-go"
+abstract: "Zero-dependency Go 1.22 client and deterministic carrier vetting evaluator for U.S. DOT FMCSA Open Data (az4n-8mr2 Motor Carrier Census, 6eyk-hxee Licensing & Insurance / BMC-84 bond and revocation flags, rbkj-cgst SMS Out-of-Service metrics) and Strong Tower Consulting open freight REST endpoints."
+keywords:
+  - "golang"
+  - "fmcsa"
+  - "usdot"
+  - "freight"
+  - "trucking"
+  - "carrier-vetting"
+  - "double-brokering"
+  - "strong-tower-consulting"
